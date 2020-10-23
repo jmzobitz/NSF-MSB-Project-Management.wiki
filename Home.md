@@ -6,5 +6,6 @@
 
 ## R package misc
 
+* JZ initial [sketch of package layout and process](https://drive.google.com/file/d/1eYV_rN7_coNPTRD7SY0r2VPFA5DMEJwU/view?usp=sharing)
 * This R package can help check for available names: https://github.com/r-lib/available
 * In addition to [NEON-Utilities](https://github.com/NEONScience/NEON-utilities), there is also now [neonstore](https://github.com/cboettig/neonstore) to help with data provenance issues. Some ongoing work to integrate the two, see [this issue](https://github.com/NEONScience/NEON-utilities/issues/99).
