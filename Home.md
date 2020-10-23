@@ -1,3 +1,8 @@
 # Welcome to the NSF-MSB-Project-Management wiki!
 
 [Link to online google doc of proposal](https://docs.google.com/document/d/1DuxFrRTpQnxzBDAb6sYyj3DJU6Y0AvPkuymeorhyHPQ/edit?usp=sharingl)
+
+## R package misc
+
+* This R package can help check for available names: https://github.com/r-lib/available
+* In addition to [NEON-Utilities](https://github.com/NEONScience/NEON-utilities), there is also now [neonstore](https://github.com/cboettig/neonstore) to help with data provenance issues. Some ongoing work to integrate the two, see [this issue](https://github.com/NEONScience/NEON-utilities/issues/99).
