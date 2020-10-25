@@ -3,6 +3,7 @@
 ## General proposal Resources
 
 * [Link to online google doc of proposal](https://docs.google.com/document/d/1DuxFrRTpQnxzBDAb6sYyj3DJU6Y0AvPkuymeorhyHPQ/edit?usp=sharingl)
+* COSORE paper [out in Global Change Biology](https://onlinelibrary.wiley.com/doi/10.1111/gcb.15353)
 
 ## R package misc
 
