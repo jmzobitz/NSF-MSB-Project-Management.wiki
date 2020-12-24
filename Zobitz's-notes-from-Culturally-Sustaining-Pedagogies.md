@@ -8,3 +8,7 @@
 
 ## Chapter 3 Notes
 * Makes me realize the importance of honoring the student experiences & lived history (bilingual language brokering of Elisa).  Perhaps have an activity at the start of lab group where students present their autobiography?
+
+## Chapter 4 Notes
+* Uses the idea of Culturally Sustaining / Revitalizing Pedagogy (pg 62).  I like this. Three components (a) assymmetrical power relations, (b) need to reclaim / revitalize what has been disrupted by colonialization, and (c) need for community based accountability.  This could be a way to think about research practice.
+* Defines the "inward gaze" - a position of reflectance and colonization as it has been internalized.
