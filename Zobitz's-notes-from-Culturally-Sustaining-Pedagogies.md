@@ -12,3 +12,13 @@
 ## Chapter 4 Notes
 * Uses the idea of Culturally Sustaining / Revitalizing Pedagogy (pg 62).  I like this. Three components (a) assymmetrical power relations, (b) need to reclaim / revitalize what has been disrupted by colonialization, and (c) need for community based accountability.  This could be a way to think about research practice.
 * Defines the "inward gaze" - a position of reflectance and colonization as it has been internalized.
+
+## Chapter 5 Notes
+* pg 85 "As the youth became more comfortable with their role as researchers, they began to assert control on how the information was delivered."  Something to think about with research - am I giving researchers enough control on how information is delivered?
+* Language, "code-meshing" is important!
+* pg 93: "Using their platform to take action was central to the participant's vision of a CSP approach to teaching."
+* Suggests using a more organic form of CSP that depends on the needs of the participants (FUBU!) - "nos-otras" - love this!
+
+## Chapter 6 Notes
+* pg 100: "sacred spaces" spaces where students continue their development as critical members of society.  Followed up with "truth spaces" pg 102
+* Humanizing teaching: "I don't expect you to open up unless I do the same thing."
