@@ -22,3 +22,13 @@
 ## Chapter 6 Notes
 * pg 100: "sacred spaces" spaces where students continue their development as critical members of society.  Followed up with "truth spaces" pg 102
 * Humanizing teaching: "I don't expect you to open up unless I do the same thing."
+
+## Chapter 7 Notes
+* pg 119: Key question: "What are we seeking to sustain through CSP?"
+* pg 133: "Should adjust the White gaze to recoginition that occurs in joy by means of collective laughter."
+
+## Chapter 8 Notes
+* Author defined culturally relevant pedagogy (originally), doesn't see in practice -3 pillars (1) focus on student learning, (2) developing students cultural competence, (3) supporting their critical consciousness
+* Pg 143: "Culture encompasses worldview, thought patterns, .... "
+* pg 145: "The goal of cultural competence is to ensure that students remain grounded in their culture of origin while acquiring knowledge and skill in at least one additional culture."
+* Pg 148: Where I'm From George Ella Lyon
