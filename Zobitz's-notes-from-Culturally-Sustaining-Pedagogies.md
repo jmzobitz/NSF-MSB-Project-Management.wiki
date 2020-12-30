@@ -32,3 +32,12 @@
 * Pg 143: "Culture encompasses worldview, thought patterns, .... "
 * pg 145: "The goal of cultural competence is to ensure that students remain grounded in their culture of origin while acquiring knowledge and skill in at least one additional culture."
 * Pg 148: Where I'm From George Ella Lyon
+
+## Chapter 9 Notes
+* Pg 170: "CSP must create generative spaces for learning that support and sustain the practices of youth .. should also expose those practices that must be revised in the project of cultural justice."
+
+## Chapter 10 Notes
+* Pg 176: "We suggest that perceptions of different population's language us as academic or unacademic should be understood in relation to raciolinguistic ideologies."
+* raciolinguistic ideologies conflate certain racialized persons with linguistic deficiency irrespective of empirical linguistic practices.  Almost like a double standard.
+* CSP approaches imagines minoritized linguistic practices as central components across all stages of the learning context.
+* pg 185: "Linguistic purity - like racial purity - is an ideological construct."
