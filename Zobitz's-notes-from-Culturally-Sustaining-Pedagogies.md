@@ -41,3 +41,19 @@
 * raciolinguistic ideologies conflate certain racialized persons with linguistic deficiency irrespective of empirical linguistic practices.  Almost like a double standard.
 * CSP approaches imagines minoritized linguistic practices as central components across all stages of the learning context.
 * pg 185: "Linguistic purity - like racial purity - is an ideological construct."
+
+## Chapter 11 Notes
+* pg 192: "A social justice education for immigrant youth must recognize their diverse identities and engage in the act of redistribution."
+* pg 198: Important to acknowledge inequities, while also providing students the tools to address them.
+
+## Chapter 12 Notes
+* pg 212: "Working and knowing cannot be teased apart."
+* pg 218: "It is the responsibility of Western scholars and society to engage in decolonizing ..." Powerful paragraph
+* Some more references to look into on page 221
+
+## Chapter 15 Notes
+* pg 262: Ecological framing - need to take into consideration contexts outside of school. 
+* pg 264: Look into the PVEST framework (Phenomological Variant of Ecological Systems Theory)
+* pg 265: Need to deconstruct race, culture, and ethnicity
+* pg 267: People belong to multiple cultural communities.
+* pg 269: These are all good questions that we need / should think about.
