@@ -51,6 +51,10 @@
 * pg 218: "It is the responsibility of Western scholars and society to engage in decolonizing ..." Powerful paragraph
 * Some more references to look into on page 221
 
+## Chapter 14 Notes
+* pg 250: I like the definition of "cultural community"  Something to think about in terms of a research group.
+* pg 252: I should explore this idea of a "third space" some more.
+
 ## Chapter 15 Notes
 * pg 262: Ecological framing - need to take into consideration contexts outside of school. 
 * pg 264: Look into the PVEST framework (Phenomological Variant of Ecological Systems Theory)
