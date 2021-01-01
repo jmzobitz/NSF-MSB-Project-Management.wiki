@@ -51,6 +51,12 @@
 * pg 218: "It is the responsibility of Western scholars and society to engage in decolonizing ..." Powerful paragraph
 * Some more references to look into on page 221
 
+## Chapter 13 Notes
+* Powerful quote that starts this chapter.
+* pg 226: Ontological distance - dehumanizing distance between subjects that emerges.
+* CRP requires a decolonizing mindset - like the definition given on pg 227
+* This is a really good chapter - I liked the focus on theory and practice.
+
 ## Chapter 14 Notes
 * pg 250: I like the definition of "cultural community"  Something to think about in terms of a research group.
 * pg 252: I should explore this idea of a "third space" some more.
