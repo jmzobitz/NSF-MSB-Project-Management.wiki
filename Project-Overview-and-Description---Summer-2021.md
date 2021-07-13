@@ -6,3 +6,7 @@
 
 * When you review the documentation for your NEON data product, provide a one paragraph summary of the data, along with the relative uncertainty.
 
+Volumetric water content:
+This document of data is the explanation and process of converting sensor measurements using Sentek TriScan sensors at different depths to gather soil water content and water salinity. The sensors are set at multiple depths in all NEON soil plots and data is collected in one- and 30-minute time intervals for averages of soil water content and water salinity. Sensors collect data in percent units (𝜃%) for soil water content while water salinity is collected with a unitless volumetric ion content value (Si). The relative uncertainty is measurement uncertainty due to taking averages of 33 soil blocks and using the average as a constant value for calibration. 
+
+CO2 at depth (concentration):
