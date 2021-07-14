@@ -1,6 +1,15 @@
+In the summer of 2021 two undergraduate researchers will apply and analyze the flux gradient method to data collected from the [San Joaquin Experimental Range](https://www.neonscience.org/field-sites/sjer) in California.
+
 # Site studied (SJER, JZ)
 
-# Flux gradient method  (JZ)
+# Flux gradient method
+The flux-gradient approach derives from the conservation of matter in one dimension (the depth from the surface _z_). When in steady-state for a given depth, the gradient of the flux _F_ equals the production from the soil. Fluxes are assumed to follow Fick’s law of diffusion: 
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=F&space;=&space;-&space;D_{S}&space;\cdot&space;\frac{dC}{dz}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?F&space;=&space;-&space;D_{S}&space;\cdot&space;\frac{dC}{dz}" title="F = - D_{S} \cdot \frac{dC}{dz}" /></a>
+
+The diffusion coefficient D<sub>s</sub> is a function of soil physical properties, but can also vary temporally with changes in temperature, air pressure, and soil moisture. In addition to concentration profiles at a given depth, the diffusivity profile also needs to be determined. Different models for the diffusivity exist, but are generally parameterized by soil temperature, soil volumetric water content, atmospheric air pressure, and soil bulk density ([Millington and Shearer 1971](https://journals.lww.com/soilsci/Citation/1971/06000/DIFFUSION_IN_AGGREGATED_POROUS_MEDIA.7.aspx); [Moldrup et al. 1999](https://journals.lww.com/soilsci/Abstract/1999/02000/MODELING_DIFFUSION_AND_REACTION_IN_SOILS__VIII_.1.aspx)). All of these measurements are measured and available by NEON at the core terrestrial sites.
+
+The gradient (dC/dz) is estimated from finite differences taken at different depths. The flux gradient method requires the diffusivity profile and the gradient at the soil surface, which can be limited by the soil gas sampling system. In practice, the surface flux can be extrapolated from flux calculations at different depths (see [Maier and Schack-Kirchner (2014)](https://linkinghub.elsevier.com/retrieve/pii/S0168192314000665) for a review of the flux-gradient method). 
 
 # NEON data accessed (KO, LL)
 
