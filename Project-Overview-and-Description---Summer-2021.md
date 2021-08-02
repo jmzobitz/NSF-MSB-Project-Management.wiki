@@ -15,7 +15,7 @@ The gradient (dC/dz) is estimated from finite differences taken at different dep
 
 * When you review the documentation for your NEON data product, provide a one paragraph summary of the data, along with the relative uncertainty.
 
-**Pressure: **
+**Pressure:**
 **This document of data explains how pressure is measured with a digital barometer at a rate of 0.1Hz in order to calculate the one and thirty-minute averages of station pressure, pressure corrected to sea level, and pressure corrected to soil plot heights. The pressure is measured in units of kPa. The uncertainty is relative and associated with either individual pressure observations (measurement uncertainty) or mean pressure data products.**
 
 **Volumetric water content:**
